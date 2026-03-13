@@ -9,6 +9,35 @@ helper.MethodHelper();
 Console.ReadLine();
 */
 
+Console.WriteLine("a. FIRST, second");
+Console.WriteLine("b. SECOND, first");
+Console.WriteLine("c. FIRST SECOND");
+string menuChoice = Console.ReadLine();
+
+string userEntry = Console.ReadLine();
+string[] wordsEntered = userEntry.Split(' ');
+string phraseToWrite = "";
+switch (menuChoice.ToLower())
+{
+    case "a":
+        phraseToWrite = $"{wordsEntered[0].ToUpper()}, {wordsEntered[1].ToLower()}";
+        break;
+    case "b":
+        phraseToWrite = $"{wordsEntered[1].ToUpper()}, {wordsEntered[0].ToLower()}";
+        break;
+    case "c":
+        phraseToWrite = $"{wordsEntered[0].ToUpper()} {wordsEntered[1].ToUpper()}";
+        break;
+    default:
+        phraseToWrite = "The chosen option is not valid";
+        break;
+}
+
+Console.WriteLine(phraseToWrite);
+Console.ReadLine();
+
+// Thursday content
+
 Random randomizer = new Random();
 int randomNumber = randomizer.Next(6) + 1 ;       // 1-6
 Console.WriteLine(randomNumber);
