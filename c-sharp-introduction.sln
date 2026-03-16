@@ -4,6 +4,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "console", "console\console.
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleAppTemporary", "ConsoleAppTemporary\ConsoleAppTemporary.csproj", "{350C069F-5D85-438B-83CC-8C655B99E365}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WithMethods", "WithMethods\WithMethods.csproj", "{EACA0EAE-3EC0-4F27-96DC-DE94DDBC5ED5}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -18,5 +20,9 @@ Global
 		{350C069F-5D85-438B-83CC-8C655B99E365}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{350C069F-5D85-438B-83CC-8C655B99E365}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{350C069F-5D85-438B-83CC-8C655B99E365}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EACA0EAE-3EC0-4F27-96DC-DE94DDBC5ED5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EACA0EAE-3EC0-4F27-96DC-DE94DDBC5ED5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EACA0EAE-3EC0-4F27-96DC-DE94DDBC5ED5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EACA0EAE-3EC0-4F27-96DC-DE94DDBC5ED5}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
