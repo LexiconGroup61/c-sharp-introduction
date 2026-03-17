@@ -1,7 +1,20 @@
 ﻿// See https://aka.ms/new-console-template for more information
 
+
+using WithMethods;
+using WithMethods.Enums;
+
+
+Book book = new Book("The hobbit a book About Something");
+Book otherBook = new Book();
+otherBook.SetTitle("true grit");
+otherBook.SetTitle("");
+Console.WriteLine(otherBook.GetTitle());
+Console.ReadLine();
+
+
 string[][] catalogue = [
-[ "Title", "Author", "Year"],
+[ "Title", "Author", "Year", Binding.Hardcover.ToString()],
 [ "Title", "Author", "Year"],
 [ "Title", "Author", "Year"]
 ];
@@ -54,3 +67,12 @@ string WordComparison(int numberToUse, string confusingWord)
     return confusingWord;
 }
 
+Season season = Season.Spring;
+string altSeason = "Late autumn";
+
+Season[] seasons = [Season.Spring, Season.Summer];
+
+Console.WriteLine(season);
+Console.WriteLine(altSeason);
+
+Console.ReadLine();
